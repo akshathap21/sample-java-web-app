@@ -154,7 +154,7 @@
                 <span class="cmd typing">./deploy --env=production</span>
             </div>
 
-            <h1>HELLO, <span>DEVOPS XXXXXXX </span></h1>
+            <h1>HELLO, <span>DEVOPS LEARNERS  </span></h1>
 
             <div class="line">Build &rarr; Test &rarr; Release &rarr; Monitor</div>
 
