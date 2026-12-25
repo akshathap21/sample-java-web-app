@@ -165,7 +165,7 @@
                 <div class="stage">✔ Monitor</div>
             </div>
 
-            <div class="author">&gt; Created by Basava Raju V</div>
+            <div class="author">&gt; Created by AKSHATHA P</div>
             <div class="footer">&copy; 2026 | Powered by Innovation &amp; Technology</div>
         </div>
     </div>
